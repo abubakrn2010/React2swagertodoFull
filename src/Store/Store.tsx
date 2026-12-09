@@ -1,13 +1,12 @@
+// import { configureStore } from '@reduxjs/toolkit'
+// import counterSlice from './Redux'
 
-import { configureStore } from '@reduxjs/toolkit'
-import counterSlice from './Redux'
+// export const store = configureStore({
+//   reducer: {
+//     counter: counterSlice
+//   }
+// })
 
-export const store = configureStore({
-  reducer: {
-    counter: counterSlice
-  }
-})
-
-export type RootState = ReturnType<typeof store.getState>
-export type AppDispatch = typeof store.dispatch
-export type AppStore = typeof store
+// export type RootState = ReturnType<typeof store.getState>
+// export type AppDispatch = typeof store.dispatch
+// export type AppStore = typeof store

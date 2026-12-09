@@ -6,7 +6,6 @@ import Layout from './Layout'
 
 const Home = lazy(() => import('./Home'))
 const About = lazy(() => import('./About'))
-const Product =lazy(()=> import('./Product'))
 
 const App = () => {
   const router = createBrowserRouter([
