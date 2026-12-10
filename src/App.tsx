@@ -1,4 +1,3 @@
-
 import { lazy, Suspense } from 'react'
 import { createBrowserRouter } from 'react-router'
 import { RouterProvider } from 'react-router/dom'
@@ -6,6 +5,7 @@ import Layout from './Layout'
 
 const Home = lazy(() => import('./Home'))
 const About = lazy(() => import('./About'))
+const Info = lazy(() => import('./Info'))
 
 const App = () => {
   const router = createBrowserRouter([
@@ -20,9 +20,10 @@ const App = () => {
         {
           path: 'About',
           element: <About />
-        },{
-          path:'Product',
-          element:<Product/>
+        },
+        {
+          path: 'Info/:id',
+          element: <Info />
         }
       ]
     },

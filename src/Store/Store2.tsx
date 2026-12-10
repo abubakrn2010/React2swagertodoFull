@@ -2,11 +2,11 @@
 import { configureStore } from '@reduxjs/toolkit'
 import todoReducer from './Redux2'
 
-export const Store2 = configureStore({
+export const store2 = configureStore({
   reducer: {
     todos: todoReducer
   }
 })
 
-export type RootState2 = ReturnType<typeof Store2.getState>
-export type AppDispatch2 = typeof Store2.dispatch
+export type RootState2 = ReturnType<typeof store2.getState>
+export type AppDispatch2 = typeof store2.dispatch
